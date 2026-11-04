@@ -21,6 +21,6 @@ For a reproducible simulation, keep the executor, scientific environment, image 
 
 ## Boundaries and help
 
-JupyterHub may restart without changing the canonical research home. Persistent agent messages live in ACP, **not** merely in a Jupyter browser tab. A missing notebook is a storage/mount question; a missing prior conversation is an ACP identity/state question. Consult [Troubleshooting](Troubleshooting.md) and include redacted error messages, time, request/run ID, environment and reproducible steps in an issue.
+JupyterHub may restart without changing the canonical research home. Persistent agent messages live in ACP, **not** merely in a Jupyter browser tab. A missing notebook is a storage/mount question; a missing prior conversation is an ACP identity/state question. Consult [Troubleshooting](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Troubleshooting) and include redacted error messages, time, request/run ID, environment and reproducible steps in an issue.
 
 See [M3 end-to-end guide](https://github.com/nyameko/infra-hpc-qc-k8s/blob/main/docs/tutorials/m3-account-workbench-slurm-sprint.md) and [research workbench operations](https://github.com/nyameko/infra-hpc-qc-k8s/blob/main/docs/tutorials/m2a-jupyterhub-kubespawner-workbench.md).

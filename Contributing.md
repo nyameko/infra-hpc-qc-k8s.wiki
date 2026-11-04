@@ -10,4 +10,4 @@ State user role, sanitized environment, affected component, expected/actual beha
 
 Keep the change narrow; reference the issue, describe changed contracts, provide validation and backward-compatibility risks, identify migrations or irreversible effects, update user/developer docs, and explain how to roll back. Preserve historical lessons while making newer status explicit. Do not merge solely because CI passed.
 
-For local execution see [Developer guide](Developer-guide.md). For doc format use [Wiki publishing and editorial policy](https://github.com/nyameko/infra-hpc-qc-k8s/blob/main/docs/WIKI_PUBLISHING.md).
+For local execution see [Developer guide](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Developer-guide). For doc format use [Wiki publishing and editorial policy](https://github.com/nyameko/infra-hpc-qc-k8s/blob/main/docs/WIKI_PUBLISHING.md).

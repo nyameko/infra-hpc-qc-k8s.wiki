@@ -8,14 +8,14 @@ Infrastructure as Code, operations, and reproducible engineering for the hybrid 
 
 | You want to… | Read |
 |---|---|
-| Understand platform layers, responsibilities and topology | [Architecture](Architecture.md) |
-| Join as a researcher and use notebooks/Slurm | [Researcher guide](Researcher-guide.md) |
-| Reproduce an installation in your own cloud | [Installation](Installation.md) |
-| Inspect or operate the existing deployment | [Operator runbook](Operator-runbook.md) |
-| Diagnose a failure without destroying evidence | [Troubleshooting](Troubleshooting.md) |
-| Review security and credential ownership | [Security and recovery](Security-and-recovery.md) |
-| Modify Terraform, Ansible, Argo CD or tests | [Developer guide](Developer-guide.md) |
-| Report or contribute a change | [Contributing](Contributing.md) |
+| Understand platform layers, responsibilities and topology | [Architecture](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Architecture) |
+| Join as a researcher and use notebooks/Slurm | [Researcher guide](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Researcher-guide) |
+| Reproduce an installation in your own cloud | [Installation](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Installation) |
+| Inspect or operate the existing deployment | [Operator runbook](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Operator-runbook) |
+| Diagnose a failure without destroying evidence | [Troubleshooting](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Troubleshooting) |
+| Review security and credential ownership | [Security and recovery](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Security-and-recovery) |
+| Modify Terraform, Ansible, Argo CD or tests | [Developer guide](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Developer-guide) |
+| Report or contribute a change | [Contributing](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Contributing) |
 
 ## Platform ownership
 
@@ -29,14 +29,14 @@ Canonical references: [README](https://github.com/nyameko/infra-hpc-qc-k8s/blob/
 
 ## Guide and automated help
 
-See [Guide integration and ticket routing](Guide-assistance.md) and the [machine-readable discovery index](guide-index.json). Public documentation is not an execution authorization.
+See [Guide integration and ticket routing](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Guide-assistance) and the [machine-readable discovery index](https://github.com/nyameko/infra-hpc-qc-k8s/blob/dev/docs/wiki/guide-index.json). Public documentation is not an execution authorization.
 
 
 ## Subsystem deep dives
 
-- [Networking and private access](Networking-and-private-access.md)
-- [Kubernetes GitOps and deployments](Kubernetes-GitOps-and-deployments.md)
-- [Slurm and resource scheduling](Slurm-and-resource-scheduling.md)
-- [Storage postgresql and recovery](Storage-postgresql-and-recovery.md)
-- [Monitoring and security operations](Monitoring-and-security-operations.md)
-- [Cloud portability and contribution patterns](Cloud-portability-and-contribution-patterns.md)
+- [Networking and private access](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Networking-and-private-access)
+- [Kubernetes GitOps and deployments](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Kubernetes-GitOps-and-deployments)
+- [Slurm and resource scheduling](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Slurm-and-resource-scheduling)
+- [Storage postgresql and recovery](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Storage-postgresql-and-recovery)
+- [Monitoring and security operations](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Monitoring-and-security-operations)
+- [Cloud portability and contribution patterns](https://github.com/nyameko/infra-hpc-qc-k8s/wiki/Cloud-portability-and-contribution-patterns)
